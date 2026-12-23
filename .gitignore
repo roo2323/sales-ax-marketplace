@@ -1,0 +1,15 @@
+# Secrets / credentials — never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.*
+*credentials*
+*token*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

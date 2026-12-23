@@ -6,7 +6,7 @@
     {
       "name": "sales-ax",
       "source": "./plugins/sales-ax",
-      "description": "D2C영업담당 영업팀 AX — 회의록 적재(meeting-log)·주간보고 적재(weekly-report)·회의록 질의(status-query) 3종 스킬. 신재호 책임의 \"회의록\" 노션 DB 정합: 회의 1건=페이지 1개 적재(지시·결정·미결은 본문 고정 섹션 서술, 행 분해 금지), 분류 사전은 DB select 런타임 조회(하드코딩 금지). DB 속성 필터 + 본문 결정/미결·AI요약 추출 질의 + Notion AI 네이티브 안내. 주간보고는 회의유형=주간+소분류=주간보고로 최소 흡수(별도 DB 후속). 영업담당 전체 일반화(팀은 DB 값) (v0.2.0)"
+      "description": "D2C영업담당 영업팀 AX — 회의록 적재(meeting-log)·주간보고 적재(weekly-report)·회의록 질의(status-query)·영업메일 적재(mail-collect) 4종 스킬. 신재호 책임의 \"회의록\" 노션 DB 정합: 회의 1건=페이지 1개 적재(지시·결정·미결은 본문 고정 섹션 서술, 행 분해 금지), 분류 사전은 DB select 런타임 조회(하드코딩 금지). DB 속성 필터 + 본문 결정/미결·AI요약 추출 질의 + Notion AI 네이티브 안내. 주간보고는 회의유형=주간+소분류=주간보고로 최소 흡수(별도 DB 후속). mail-collect는 본인 메일 커넥터(Outlook/Gmail)로 최근 영업메일을 노션 허브에 중복 없이 append(평일 오전 예약 실행 지원·복붙 세팅 가이드 포함). 영업담당 전체 일반화(팀은 DB 값) (v0.3.0)"
     }
   ]
 }
